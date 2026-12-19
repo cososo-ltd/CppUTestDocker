@@ -55,8 +55,8 @@ RUN git clone --depth 1 --branch clang_19 https://github.com/include-what-you-us
 # Renovate (renovate.json), which opens a pull request moving the tag and the
 # SHA together when wolfSSL releases; see README.md.
 # renovate: datasource=git-tags packageName=https://github.com/wolfSSL/wolfssl.git versioning=regex:^v(?<major>\d+)\.(?<minor>\d+)\.(?<patch>\d+)-stable$
-ARG WOLFSSL_TAG=v5.9.4-stable
-ARG WOLFSSL_SHA=3c5eead44904df64e6a5a1f4ebdce377d35a849a
+ARG WOLFSSL_TAG=v5.9.6-stable
+ARG WOLFSSL_SHA=e45c9bb894c69176b7c1b8c45aa04fbe258a3370
 WORKDIR /tmp/wolfssl
 RUN git clone --depth=1 --branch=${WOLFSSL_TAG} https://github.com/wolfSSL/wolfssl.git . \
  && [ "$(git rev-parse HEAD)" = "${WOLFSSL_SHA}" ] \
